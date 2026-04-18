@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ask Lenny's Podcast</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Ask Lenny's Podcast</h1>
+      <p class="subtitle">Search 300 episodes for insights on product, growth, and startups</p>
+      <div id="status-bar" class="status-bar hidden"></div>
+    </header>
+
+    <main>
+      <form id="search-form">
+        <textarea
+          id="question"
+          placeholder="e.g. What do experts say about hiring your first PM? What did Shreyas Doshi say about prioritization?"
+          rows="3"
+          required
+        ></textarea>
+        <button type="submit" id="submit-btn">Ask</button>
+      </form>
+
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <span>Searching across 300 episodes…</span>
+      </div>
+
+      <section id="results" class="hidden">
+        <div id="answer-box" class="answer-box">
+          <div id="answer-text"></div>
+        </div>
+
+        <div id="sources-section">
+          <h2 class="sources-heading">Sources</h2>
+          <div id="sources-list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

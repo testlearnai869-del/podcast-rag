@@ -1,0 +1,7 @@
+.env
+data/chroma_db/
+data/knowledge_graph.pkl
+__pycache__/
+*.pyc
+.venv/
+venv/
